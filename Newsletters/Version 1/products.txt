@@ -1,0 +1,32 @@
+Uptivity Products - Titles & Descriptions
+-----------------------------------------
+
+1. JustSell
+   A complete e-commerce platform for B2B and B2C. Includes wholesale and retail stores, EPOS integration, rental/hire management, stock control, and customer portals.
+
+2. MaintainPad
+   A modern asset management and CMMS system for businesses to manage maintenance schedules, track assets, work orders, and compliance logs.
+
+3. Keyzi
+   Smart key management using QR codes and smart tags. Lets businesses track, manage, and secure keys across staff, sites, and vehicles.
+
+4. Chekki
+   A visitor and staff check-in system with QR badges, real-time logs, and reporting for safer and more professional site access.
+
+5. Delivity
+   A delivery and logistics management platform that connects orders, routes, and drivers. Ideal for managing last-mile deliveries.
+
+6. Digital Documents
+   A cloud-based document automation tool to create, send, and manage proposals, quotes, and contracts with digital signatures.
+
+7. Smart Workorders
+   A work order tracking system that allows businesses to assign, monitor, and close tasks and jobs in real time.
+
+8. Stock Control
+   Inventory and stock ageing system to manage stock levels, track movement, and reduce waste while maximising sales opportunities.
+
+9. YouDo
+   A simple training and task assignment tool to onboard and manage staff responsibilities, track completions, and ensure compliance.
+
+10. AICG (AI Content Generator)
+    An AI-powered content generation and marketing platform. Helps create landing pages, blogs, social media, newsletters, and SEO-optimised content with images and publishing automation.

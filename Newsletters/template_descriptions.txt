@@ -1,0 +1,25 @@
+1. Community Updates Newsletter
+
+This newsletter keeps readers in the loop with company or community news. It mixes short headlines, friendly copy, and quick links so readers can scan or dive deeper. The design usually uses bold section headers, a clean layout, and images to break up text. Its main purpose is to build trust and show that the brand is active, transparent, and approachable.
+
+2. Product Launch Newsletter
+
+This one announces new products or features. It usually has a big hero image or banner at the top, with a bold call-to-action like “Shop Now” or “Discover More.” The copy is short, punchy, and focused on benefits. It’s meant to grab attention, excite readers, and drive immediate clicks or sales.
+
+3. Educational / Tips Newsletter
+
+This type shares helpful guides, tips, or “how-to” content. The layout is more text-focused, often with bullet points or step-by-step breakdowns. It’s less about selling and more about positioning the sender as an expert. It builds credibility and keeps subscribers engaged by providing value, not just promotions.
+
+4. Seasonal / Holiday Newsletter
+
+These are themed around holidays, seasons, or special events (like Christmas, Summer Sales, or New Year). They use festive colours, playful graphics, and time-sensitive offers. The aim is to tap into seasonal moods and encourage quick action — often with discounts, bundles, or limited-time deals.
+
+5. Customer Story / Case Study Newsletter
+
+This format highlights customer success stories or testimonials. It usually combines quotes, short stories, or stats with images of real people or businesses. The goal is to inspire confidence, show proof that the product works, and encourage new customers to join in. It’s persuasive but feels authentic because it’s told through the customer’s voice.
+
+6. Promotional / Sales Newsletter
+
+This one is straightforward — heavy on visuals, discounts, and product grids. It often includes coupon codes, “Shop Now” buttons, and urgency triggers like “Ends Tonight.” The layout is busy but deliberate, with multiple sections for different offers. Its job is to directly drive purchases, making it the most sales-oriented type of newsletter.
+
+Would you like me to now put these six descriptions into a formatted text file (like uptivity_newsletters.txt) so you can feed it directly into Claude?

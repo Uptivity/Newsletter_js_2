@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "backend/serverless.js", "use": "@vercel/node" },
+    {
+      "src": "Newsletter-Editor-App/package.json",
+      "use": "@vercel/static-build",
+      "config": { 
+        "distDir": "dist",
+        "buildCommand": "npm run build"
+      }
+    }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/backend/serverless.js" },
+    { "src": "/(.*)", "dest": "/Newsletter-Editor-App/dist/$1" }
+  ]
+}
+
